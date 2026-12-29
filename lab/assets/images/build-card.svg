@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 260">
+    <defs><linearGradient id="g" x2="1" y2="1"><stop stop-color="#0c1c3b"/><stop offset="1" stop-color="#211044"/></linearGradient><radialGradient id="r"><stop stop-color="#9877ff" stop-opacity=".35"/><stop offset="1" stop-color="#9877ff" stop-opacity="0"/></radialGradient></defs>
+    <rect width="360" height="260" rx="18" fill="url(#g)"/><circle cx="180" cy="115" r="150" fill="url(#r)"/>
+    <g><rect x="88" y="55" width="184" height="132" rx="16" fill="#0a1834" stroke="#2ddfff" stroke-width="5"/><path d="M140 105l-28 25 28 25M220 105l28 25-28 25M195 96l-25 68" stroke="#8e7aff" stroke-width="8" fill="none" stroke-linecap="round" stroke-linejoin="round"/></g><path d="M28 210H332" stroke="#9877ff" stroke-opacity=".55" stroke-width="2"/>
+    <text x="28" y="238" fill="#fff" font-family="Arial,sans-serif" font-size="18" font-weight="700">Build & Experiment</text>
+    </svg>

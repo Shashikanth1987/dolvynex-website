@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 260">
+    <defs><linearGradient id="g" x2="1" y2="1"><stop stop-color="#0c1c3b"/><stop offset="1" stop-color="#211044"/></linearGradient><radialGradient id="r"><stop stop-color="#ffb94f" stop-opacity=".35"/><stop offset="1" stop-color="#ffb94f" stop-opacity="0"/></radialGradient></defs>
+    <rect width="360" height="260" rx="18" fill="url(#g)"/><circle cx="180" cy="115" r="150" fill="url(#r)"/>
+    <g><circle cx="180" cy="120" r="67" fill="#11234a" stroke="#9d7aff" stroke-width="6"/><g stroke="#27ddff" stroke-width="5"><path d="M180 53v-25M180 212v-25M113 120H85M275 120h-28M132 72l-20-20M228 168l20 20M228 72l20-20M132 168l-20 20"/></g><circle cx="155" cy="110" r="8" fill="#fff"/><circle cx="205" cy="110" r="8" fill="#fff"/><path d="M150 150q30 25 60 0" stroke="#ffbf55" stroke-width="6" fill="none" stroke-linecap="round"/></g><path d="M28 210H332" stroke="#ffb94f" stroke-opacity=".55" stroke-width="2"/>
+    <text x="28" y="238" fill="#fff" font-family="Arial,sans-serif" font-size="18" font-weight="700">AI & Intelligent Tools</text>
+    </svg>

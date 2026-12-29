@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#050b1c">
+<title>Dolvynex L.A.B. — Learn. Apply. Build.</title>
+<meta name="description" content="Explore Dolvynex L.A.B. — technology experiments, tools and ideas. Learn. Apply. Build.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Orbitron:wght@500;600;700;800&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#050b1c;--panel:#0d1932;--cyan:#28dcff;--purple:#9878ff;--gold:#ffbd55;--white:#f5f8ff;--muted:#aebbd2}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--bg);color:var(--white);font-family:Inter,Arial,sans-serif}a{color:inherit;text-decoration:none}
+header{height:78px;display:flex;align-items:center;justify-content:space-between;padding:10px clamp(18px,4vw,64px);background:#030817f5;border-bottom:1px solid #28dcff55;position:sticky;top:0;z-index:10}
+.brand{display:flex;align-items:center;gap:13px}.brand img{width:66px;height:56px;object-fit:contain}.brand-title{font:800 21px Orbitron,sans-serif;letter-spacing:.04em}.brand-title span{color:var(--cyan)}.brand-sub{font:600 10px Inter,sans-serif;color:var(--cyan);letter-spacing:.13em}
+nav{display:flex;align-items:center;gap:clamp(14px,2.5vw,32px);font-size:13px;font-weight:600}nav a:hover{color:var(--cyan)}.nav-cta{border:1px solid #28dcff88;border-radius:30px;padding:10px 16px}
+.hero{min-height:440px;display:flex;align-items:center;padding:clamp(28px,6vw,88px);background:linear-gradient(90deg,#050b1c 0%,#050b1ce8 35%,#050b1c18 100%),url('assets/images/lab-hero.svg') center/cover no-repeat;position:relative;overflow:hidden}
+.hero-copy{max-width:590px}.eyebrow{color:var(--cyan);font-size:11px;letter-spacing:.25em;font-weight:800;text-transform:uppercase}.hero h1{font:800 clamp(38px,5vw,65px)/1.08 Orbitron,sans-serif;margin:17px 0 12px;letter-spacing:.015em}.hero h1 span{color:var(--cyan)}.hero p{max-width:500px;color:#d5def0;line-height:1.7;font-size:16px}.hero-actions{display:flex;gap:13px;flex-wrap:wrap;margin-top:25px}.btn{padding:13px 22px;border-radius:28px;background:var(--cyan);color:#03101f;font-weight:800;font-size:13px;border:1px solid var(--cyan);display:inline-flex;align-items:center;gap:10px}.btn.secondary{background:#07152bd9;color:#eaf7ff;border-color:#9878ff}.btn:hover{filter:brightness(1.12);transform:translateY(-2px)}
+.section{padding:34px clamp(18px,4vw,64px) 10px}.section-head{display:flex;justify-content:space-between;align-items:center;margin-bottom:16px}.section h2{font:700 clamp(20px,2.4vw,28px) Orbitron,sans-serif;margin:0}.section-head a{font-size:12px;color:var(--cyan)}.grid{display:grid;grid-template-columns:repeat(4,1fr);gap:18px}.tile{background:linear-gradient(145deg,#101f3d,#0a1429);border:1px solid #2adfff38;border-radius:16px;overflow:hidden;transition:transform .2s,border-color .2s,box-shadow .2s}.tile:hover{transform:translateY(-5px);border-color:#28dcff;box-shadow:0 12px 34px #16cfff20}.tile img{width:100%;display:block;aspect-ratio:360/260;object-fit:cover}.tile-body{padding:16px}.tile h3{font:700 15px Orbitron,sans-serif;margin:0 0 8px;color:#eaf8ff}.tile p{margin:0;color:var(--muted);font-size:13px;line-height:1.55}.tile .more{display:inline-block;margin-top:13px;color:var(--cyan);font-size:12px;font-weight:700}
+.feature{margin:38px clamp(18px,4vw,64px);padding:clamp(24px,4vw,42px);border:1px solid #9878ff77;border-radius:18px;background:radial-gradient(ellipse at 85% 20%,#5d43a733,transparent 40%),linear-gradient(115deg,#101b37,#0a1428);display:flex;align-items:center;justify-content:space-between;gap:25px}.feature h2{font:800 clamp(24px,3vw,36px) Orbitron,sans-serif;margin:0 0 10px}.feature p{max-width:650px;color:#c6d1e5;line-height:1.65;margin:0;font-size:14px}
+footer{border-top:1px solid #ffffff1c;padding:24px clamp(18px,4vw,64px);display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap;color:#9eacc5;font-size:11px}footer a{color:var(--cyan)}
+@media(max-width:800px){.grid{grid-template-columns:repeat(2,1fr)}header{height:auto;align-items:flex-start;flex-direction:column;gap:12px}nav{width:100%;justify-content:space-between;gap:9px;font-size:11px}.hero{min-height:400px;background-position:60% center}.feature{align-items:flex-start;flex-direction:column}}
+@media(max-width:480px){.grid{grid-template-columns:1fr}.tile{display:grid;grid-template-columns:42% 1fr}.tile img{height:100%;aspect-ratio:auto}.tile-body{padding:13px}.hero h1{font-size:34px}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{transition:none!important}}
+</style></head>
+<body>
+<header>
+<a class="brand" href="/" aria-label="Back to Dolvynex"><img src="../assets/logos/lab-logo.webp" alt="Dolvynex L.A.B. logo"><span><span class="brand-title">DOLVYNEX<span>X</span></span><br><span class="brand-sub">L.A.B. · LEARN. APPLY. BUILD.</span></span></a>
+<nav aria-label="L.A.B. navigation"><a href="/lab/">Home</a><a href="#explore">Explore</a><a href="#sonar">Our Projects</a><a href="#about">About</a><a class="nav-cta" href="mailto:hello@dolvynex.com">Contact</a></nav>
+</header>
+<main>
+<section class="hero">
+<div class="hero-copy"><div class="eyebrow">Dolvynex Technology Studio</div><h1>Ideas become<br><span>experiments.</span></h1><p>A space to explore technology, build useful tools and turn curious ideas into working products.</p><div class="hero-actions"><a class="btn" href="#explore">Explore the Lab　→</a><a class="btn secondary" href="#sonar">Discover Sonar</a></div></div>
+</section>
+<section class="section" id="explore"><div class="section-head"><h2>Explore the Lab</h2><a href="#explore">Discover more →</a></div>
+<div class="grid">
+<article class="tile" id="sonar"><img src="assets/images/sonar-card.svg" alt="Abstract sonar radar illustration"><div class="tile-body"><h3>Dolvynex Sonar</h3><p>A web-monitoring and alert concept that helps keep an eye on changes that matter.</p><a class="more" href="mailto:hello@dolvynex.com?subject=Dolvynex%20Sonar">Explore Sonar →</a></div></article>
+<article class="tile"><img src="assets/images/build-card.svg" alt="Code window illustration"><div class="tile-body"><h3>Build &amp; Experiment</h3><p>Small experiments, prototypes and practical software ideas taking shape.</p><a class="more" href="mailto:hello@dolvynex.com?subject=Build%20and%20Experiment">Explore projects →</a></div></article>
+<article class="tile"><img src="assets/images/cloud-card.svg" alt="Cloud engineering illustration"><div class="tile-body"><h3>Cloud &amp; Engineering</h3><p>Exploring reliable systems, cloud platforms, automation and modern engineering.</p><a class="more" href="mailto:hello@dolvynex.com?subject=Cloud%20and%20Engineering">Explore work →</a></div></article>
+<article class="tile"><img src="assets/images/ai-card.svg" alt="AI concept illustration"><div class="tile-body"><h3>AI &amp; Intelligent Tools</h3><p>Experiments with AI-powered workflows, useful assistants and emerging ideas.</p><a class="more" href="mailto:hello@dolvynex.com?subject=AI%20and%20Intelligent%20Tools">Explore ideas →</a></div></article>
+</div></section>
+<section class="feature" id="about"><div><div class="eyebrow">Learn. Apply. Build.</div><h2>Curiosity is the starting point.</h2><p>Dolvynex L.A.B. is where we explore, test and develop technology-led ideas. Some begin as experiments. Some grow into products. Every build starts with a question.</p></div><a class="btn secondary" href="/">← Back to Dolvynex</a></section>
+</main>
+<footer><span>© Dolvynex L.A.B.</span><span>Learn. Apply. Build.</span><a href="/">Part of Dolvynex · Back to main site</a></footer>
+</body></html>
