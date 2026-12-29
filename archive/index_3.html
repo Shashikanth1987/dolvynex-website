@@ -1,0 +1,39 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#050b20">
+<title>Dolvynex | Driven by Imagination</title>
+<style>
+:root{--navy:#050b20;--cyan:#19d8ff;--gold:#ffc45b;--white:#f7f9ff}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--navy);color:var(--white);font-family:Inter,system-ui,-apple-system,"Segoe UI",sans-serif}a{color:inherit;text-decoration:none}
+header{min-height:82px;padding:14px clamp(18px,5vw,76px);display:flex;align-items:center;justify-content:space-between;gap:24px;background:#040a1dee;border-bottom:1px solid #28beff55}
+.brand{display:flex;align-items:center;gap:13px}.brand img{width:58px;height:48px;object-fit:contain}.brandname{font-size:clamp(20px,2.2vw,29px);font-weight:850;letter-spacing:.07em}.brandname span,h1 span{color:var(--cyan)}.tag{color:#69e6ff;font-size:12px;font-style:italic}
+nav{display:flex;align-items:center;gap:clamp(15px,3vw,42px)}nav a{font-size:14px}nav a:hover{color:var(--cyan)}.navcta{border:1px solid #19d8ff99;border-radius:30px;padding:10px 17px}
+.hero{min-height:340px;display:grid;place-items:center;text-align:center;padding:55px 20px;background:radial-gradient(ellipse at 50% 90%,#ffae4230,transparent 36%),radial-gradient(ellipse at 50% 30%,#0093ff33,transparent 43%),linear-gradient(#071632,#050b20);position:relative;overflow:hidden}
+.hero:before{content:"";position:absolute;inset:0;opacity:.22;background-image:radial-gradient(#8deaff 1px,transparent 1px);background-size:34px 34px;pointer-events:none}
+.hero-content{position:relative}.hero h1{font-size:clamp(38px,5vw,64px);letter-spacing:-.045em;margin:0}.hero .tagline{color:#7ceaff;font-size:clamp(18px,2vw,25px);font-style:italic;margin:10px 0}.descriptor{font-size:11px;letter-spacing:.28em;text-transform:uppercase;color:#dce6fa}.rule{width:110px;height:2px;margin:22px auto;background:linear-gradient(90deg,transparent,var(--cyan),var(--gold),transparent)}
+.ventures{display:grid;grid-template-columns:1fr 1fr;min-height:590px;background:#07122b}.venture{position:relative;isolation:isolate;min-height:590px;display:flex;align-items:flex-end;padding:clamp(28px,5vw,70px);background-size:cover;background-position:center;overflow:hidden}
+.venture:before{content:"";position:absolute;z-index:-1;inset:0;background:linear-gradient(0deg,#070a17f2 0%,#070a1799 43%,#070a1708 100%)}
+.storyhouse{border-right:1px solid #ffffff22}.storyhouse:after,.lab:after{content:"";position:absolute;z-index:-1;bottom:0;width:70%;height:1px}.storyhouse:after{background:var(--gold);box-shadow:0 0 28px 8px #ffb13a80}.lab:after{background:var(--cyan);box-shadow:0 0 28px 8px #19d8ff80}
+.content{max-width:520px}.kicker{font-size:11px;letter-spacing:.2em;text-transform:uppercase;color:#d4deef}.venture h2{font-size:clamp(42px,5vw,68px);line-height:1;margin:0}.storyhouse h2{font-family:Georgia,serif;color:#ffcf78}.lab h2{font-weight:850;color:#49dcff;letter-spacing:.02em}.subline{font-size:clamp(16px,1.8vw,20px);margin:14px 0 28px}
+.pulse{display:inline-flex;align-items:center;gap:16px;min-height:54px;padding:0 27px;border:1.5px solid currentColor;border-radius:999px;background:#040c1fbb;font-weight:750;animation:heartbeat 2.8s ease-in-out infinite;will-change:transform,box-shadow;transition:background .2s}
+.storyhouse .pulse{color:#ffd078;--glow:#ffb8418c}.lab .pulse{color:#48e1ff;--glow:#19d8ff8c;animation-delay:.35s}.pulse:hover,.pulse:focus-visible{transform:translateY(-2px) scale(1.035);background:#051430;animation-play-state:paused}
+@keyframes heartbeat{0%,55%,100%{transform:scale(1);box-shadow:0 0 13px 1px var(--glow)}8%{transform:scale(1.035);box-shadow:0 0 24px 4px var(--glow)}16%{transform:scale(1);box-shadow:0 0 12px 1px var(--glow)}25%{transform:scale(1.025);box-shadow:0 0 20px 3px var(--glow)}34%{transform:scale(1);box-shadow:0 0 12px 1px var(--glow)}}
+footer{text-align:center;padding:28px 18px 34px;color:#aebdd8;font-size:11px;letter-spacing:.28em;text-transform:uppercase}
+@media(max-width:760px){header{align-items:flex-start;flex-direction:column;gap:14px}nav{width:100%;justify-content:space-between;flex-wrap:wrap;gap:10px}nav a{font-size:12px}.ventures{grid-template-columns:1fr}.venture{min-height:500px}.storyhouse{border-right:0;border-bottom:1px solid #ffffff22}.hero{min-height:300px}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.pulse{animation:none}*{transition-duration:.01ms!important}}
+</style></head>
+<body>
+<header>
+<a class="brand" href="/" aria-label="Dolvynex home"><img src="assets/logos/dolvynex-mark.png" alt="Dolvynex dolphin mark"><div><div class="brandname">DOLVYNE<span>X</span></div><div class="tag">Driven by Imagination.</div></div></a>
+<nav aria-label="Main navigation"><a href="/">Home</a><a href="/storyhouse/">Storyhouse</a><a href="/lab/">L.A.B.</a><a href="#about">About</a><a class="navcta" href="mailto:hello@dolvynex.com">Contact</a></nav>
+</header>
+<main>
+<section class="hero" id="about"><div class="hero-content"><h1>DOLVYNE<span>X</span></h1><p class="tagline">Driven by Imagination.</p><p class="descriptor">An Independent Venture Studio</p><div class="rule"></div></div></section>
+<section class="ventures" aria-label="Explore Dolvynex ventures">
+<article class="venture storyhouse" style="background-image:url('assets/images/storyhouse-home.jpg')"><div class="content"><p class="kicker">Stories · Wonder · Imagination</p><h2>Storyhouse</h2><p class="subline">A Home for Magical Stories.</p><a class="pulse" href="/storyhouse/"><span>Explore Storyhouse</span><span aria-hidden="true">→</span></a></div></article>
+<article class="venture lab" style="background-image:url('assets/images/lab-home.jpg')"><div class="content"><p class="kicker">Technology · Experiments · Possibilities</p><h2>L.A.B.</h2><p class="subline">Learn. Apply. Build.</p><a class="pulse" href="/lab/"><span>Explore L.A.B.</span><span aria-hidden="true">→</span></a></div></article>
+</section></main>
+<footer>An Independent Venture Studio</footer>
+</body></html>
