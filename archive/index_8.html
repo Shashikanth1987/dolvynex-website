@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#05091b">
+<title>Dolvynex — Driven by Imagination</title>
+<meta name="description" content="Dolvynex — An Independent Venture Studio.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@600;700&family=Inter:wght@400;500;600;700;800&family=Michroma&family=Orbitron:wght@600;700;800&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#05091b;--panel:#08142e;--cyan:#39dcff;--gold:#ffc66b;--cream:#fff3dc;--muted:#c4cbe4}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;min-height:100vh;color:var(--cream);font-family:Inter,Arial,sans-serif;background:radial-gradient(50% 65% at 0% 80%,#b36b2c24,transparent 70%),radial-gradient(55% 65% at 100% 80%,#177bd52b,transparent 70%),linear-gradient(180deg,#05091b,#09132c 65%,#05091b)}a{color:inherit;text-decoration:none}
+header{width:min(1320px,calc(100% - 64px));min-height:104px;margin:auto;display:flex;align-items:center;justify-content:space-between;gap:28px;border-bottom:1px solid #39dcff35}
+.brand{display:flex;align-items:center;gap:12px;min-width:0}.brand-symbol{width:84px;height:84px;object-fit:contain;flex:none}.brand-copy{display:flex;flex-direction:column;gap:5px}.brand-name{font-family:Michroma,sans-serif;font-size:clamp(18px,2.2vw,27px);letter-spacing:.04em;line-height:1.1;color:#fff}.brand-name span{color:var(--cyan)}.brand-tagline{font-size:12px;letter-spacing:.06em;color:#72eaff;font-style:italic}
+nav{display:flex;align-items:center;gap:clamp(18px,3vw,38px);font-size:13px;font-weight:600;color:#e7edf9}nav a{transition:color .2s}nav a:hover{color:var(--cyan)}nav .contact{padding:10px 18px;border:1px solid #39dcff85;border-radius:99px}
+main{width:min(1320px,calc(100% - 64px));margin:0 auto}.intro{text-align:center;padding:30px 0 26px}.intro .descriptor{font-size:10px;letter-spacing:.34em;text-transform:uppercase;color:#d6def0;margin:0}.intro .rule{height:2px;width:120px;margin:17px auto 0;background:linear-gradient(90deg,transparent,var(--cyan),var(--gold),transparent)}
+.ventures{display:grid;grid-template-columns:1fr 1fr;gap:24px;padding:0 0 28px}.card{--accent:var(--gold);position:relative;min-height:490px;overflow:hidden;border:1px solid color-mix(in srgb,var(--accent) 55%,transparent);border-radius:26px;background:linear-gradient(155deg,#101b3b,#070e25 72%);box-shadow:0 18px 65px -28px color-mix(in srgb,var(--accent) 48%,transparent);display:flex;flex-direction:column;align-items:center;justify-content:space-between;padding:24px 28px 30px;transition:transform .3s,box-shadow .3s}.card:hover{transform:translateY(-5px);box-shadow:0 24px 75px -25px color-mix(in srgb,var(--accent) 65%,transparent)}.card:before{content:"";position:absolute;inset:0;pointer-events:none;background:radial-gradient(ellipse at 50% 28%,color-mix(in srgb,var(--accent) 17%,transparent),transparent 62%)}.card.story{--accent:var(--gold)}.card.lab{--accent:var(--cyan)}
+.card-art{position:relative;z-index:1;width:100%;height:330px;display:grid;place-items:center}.card-art img{width:min(100%,420px);height:100%;object-fit:contain;filter:drop-shadow(0 12px 24px #0008)}.card-bottom{position:relative;z-index:1;display:flex;flex-direction:column;align-items:center;gap:17px}.card-title{font-family:"Cormorant Garamond",Georgia,serif;font-size:clamp(30px,3.2vw,42px);font-weight:700;line-height:1;margin:0;color:#ffdb9b}.lab .card-title{font-family:Orbitron,sans-serif;font-size:clamp(25px,2.8vw,35px);letter-spacing:.04em;color:#64e8ff}
+.visit{position:relative;display:inline-flex;align-items:center;justify-content:center;gap:13px;min-height:48px;padding:0 26px;border:1.5px solid currentColor;border-radius:999px;background:#050b20;color:var(--gold);font-size:13px;font-weight:800;animation:heartbeat 2.8s ease-in-out infinite;box-shadow:0 0 13px color-mix(in srgb,var(--accent) 40%,transparent)}.lab .visit{color:var(--cyan);animation-delay:.35s}.visit:hover,.visit:focus-visible{background:#10203d;animation-play-state:paused}.visit .arrow{font-size:20px}@keyframes heartbeat{0%,55%,100%{transform:scale(1);box-shadow:0 0 12px color-mix(in srgb,var(--accent) 40%,transparent)}8%{transform:scale(1.035);box-shadow:0 0 25px color-mix(in srgb,var(--accent) 70%,transparent)}16%{transform:scale(1);box-shadow:0 0 12px color-mix(in srgb,var(--accent) 40%,transparent)}25%{transform:scale(1.025);box-shadow:0 0 20px color-mix(in srgb,var(--accent) 60%,transparent)}34%{transform:scale(1);box-shadow:0 0 12px color-mix(in srgb,var(--accent) 40%,transparent)}}
+footer{text-align:center;padding:14px 20px 24px;color:#aebbd5;font-size:10px;letter-spacing:.28em;text-transform:uppercase}
+@media(max-width:760px){header{width:calc(100% - 36px);padding:12px 0 16px;flex-direction:column;align-items:flex-start;gap:12px}.brand-symbol{width:66px;height:66px}nav{width:100%;justify-content:space-between;gap:12px;font-size:12px}main{width:calc(100% - 36px)}.intro{padding:24px 0 20px}.ventures{grid-template-columns:1fr;gap:18px}.card{min-height:420px;padding:18px 20px 26px}.card-art{height:280px}.card-title{font-size:34px}.lab .card-title{font-size:29px}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.card,.visit{transition:none;animation:none}.card:hover{transform:none}}
+</style>
+</head>
+<body>
+<header>
+  <a class="brand" href="/" aria-label="Dolvynex home">
+    <img class="brand-symbol" src="assets/logos/dolvynex-symbol.webp" alt="Dolvynex dolphin symbol">
+    <span class="brand-copy"><span class="brand-name">DOLVYNE<span>X</span></span><span class="brand-tagline">Driven by Imagination.</span></span>
+  </a>
+  <nav aria-label="Main navigation"><a href="/">Home</a><a href="/storyhouse/">Storyhouse</a><a href="/lab/">L.A.B.</a><a class="contact" href="mailto:hello@dolvynex.com">Contact</a></nav>
+</header>
+<main>
+  <section class="intro" aria-label="Dolvynex identity"><p class="descriptor">An Independent Venture Studio</p><div class="rule"></div></section>
+  <section class="ventures" aria-label="Explore Dolvynex ventures">
+    <article class="card story">
+      <div class="card-art"><img src="assets/logos/storyhouse-logo.webp" alt="Dolvynex Storyhouse logo"></div>
+      <div class="card-bottom"><h1 class="card-title">Storyhouse</h1><a class="visit" href="/storyhouse/"><span>Explore Storyhouse</span><span class="arrow" aria-hidden="true">→</span></a></div>
+    </article>
+    <article class="card lab">
+      <div class="card-art"><img src="assets/logos/lab-logo.webp" alt="Dolvynex L.A.B. logo"></div>
+      <div class="card-bottom"><h2 class="card-title">L.A.B.</h2><a class="visit" href="/lab/"><span>Explore L.A.B.</span><span class="arrow" aria-hidden="true">→</span></a></div>
+    </article>
+  </section>
+</main>
+<footer>An Independent Venture Studio</footer>
+</body>
+</html>
