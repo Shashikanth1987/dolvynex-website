@@ -1,300 +1,73 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta name="theme-color" content="#05091b">
-  <title>Dolvynex — Driven by Imagination</title>
-  <meta name="description" content="Dolvynex is an independent venture studio. Explore Storyhouse and L.A.B.">
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600;700&family=Inter:wght@400;500;600;700;800&family=Michroma&family=Orbitron:wght@500;600;700;800&display=swap" rel="stylesheet">
-  <style>
-    :root {
-      --night: #05091b;
-      --night-soft: #09152d;
-      --cyan: #25d9ff;
-      --gold: #ffc45f;
-      --white: #f7f8ff;
-      --muted: #d0d8e9;
-    }
-    * { box-sizing: border-box; }
-    html { scroll-behavior: smooth; }
-    body {
-      margin: 0;
-      color: var(--white);
-      background: var(--night);
-      font-family: "Inter", Arial, sans-serif;
-    }
-    a { color: inherit; text-decoration: none; }
-    .header {
-      min-height: 76px;
-      padding: 10px clamp(18px, 4vw, 64px);
-      display: flex;
-      align-items: center;
-      justify-content: space-between;
-      gap: 24px;
-      background: rgba(3, 8, 25, .97);
-      border-bottom: 1px solid rgba(37, 217, 255, .28);
-      position: relative;
-      z-index: 3;
-    }
-    .brand-image {
-      display: block;
-      width: clamp(190px, 22vw, 285px);
-      max-height: 58px;
-      object-fit: contain;
-      object-position: left center;
-    }
-    .nav { display: flex; align-items: center; gap: clamp(16px, 2.8vw, 38px); }
-    .nav a {
-      color: #e9efff;
-      font-size: 13px;
-      font-weight: 600;
-      transition: color .2s ease;
-    }
-    .nav a:hover, .nav a:focus-visible { color: var(--cyan); }
-    .nav .contact {
-      border: 1px solid rgba(37,217,255,.65);
-      border-radius: 30px;
-      padding: 10px 17px;
-    }
-
-    .hero {
-      min-height: 245px;
-      padding: 32px 20px 28px;
-      display: grid;
-      place-items: center;
-      text-align: center;
-      position: relative;
-      overflow: hidden;
-      background:
-        radial-gradient(ellipse at 50% 100%, rgba(255,177,70,.20), transparent 38%),
-        radial-gradient(ellipse at 50% 25%, rgba(0,135,255,.18), transparent 48%),
-        linear-gradient(180deg, #08142d, #05091b);
-    }
-    .hero:before {
-      content: "";
-      position: absolute;
-      inset: 0;
-      opacity: .2;
-      background-image: radial-gradient(rgba(127,221,255,.8) .8px, transparent .8px);
-      background-size: 31px 31px;
-      pointer-events: none;
-    }
-    .hero-content { position: relative; }
-    .hero-mark {
-      width: min(300px, 65vw);
-      max-height: 108px;
-      object-fit: contain;
-      margin-bottom: 9px;
-      filter: drop-shadow(0 0 16px rgba(0,174,255,.16));
-    }
-    .hero-tagline {
-      margin: 0;
-      font-family: "Michroma", sans-serif;
-      color: #76eaff;
-      font-size: clamp(11px, 1.25vw, 15px);
-      letter-spacing: .035em;
-    }
-    .descriptor {
-      margin: 10px 0 0;
-      color: #dce5f6;
-      font-size: 9px;
-      font-weight: 600;
-      letter-spacing: .32em;
-      text-transform: uppercase;
-    }
-    .hero-rule {
-      width: 105px;
-      height: 2px;
-      margin: 17px auto 0;
-      background: linear-gradient(90deg, transparent, var(--cyan), var(--gold), transparent);
-    }
-
-    .ventures {
-      display: grid;
-      grid-template-columns: 1fr 1fr;
-      min-height: 510px;
-      background: #06112a;
-    }
-    .venture {
-      min-height: 510px;
-      position: relative;
-      isolation: isolate;
-      overflow: hidden;
-      display: flex;
-      align-items: flex-end;
-      padding: clamp(26px, 4vw, 54px);
-      background-size: cover;
-      background-position: center;
-    }
-    .venture::before {
-      content: "";
-      position: absolute;
-      z-index: -1;
-      inset: 0;
-      background: linear-gradient(0deg, rgba(3,7,20,.96) 0%, rgba(3,7,20,.74) 38%, rgba(3,7,20,.08) 100%);
-    }
-    .storyhouse { border-right: 1px solid rgba(255,255,255,.14); }
-    .storyhouse::after, .lab::after {
-      content: "";
-      position: absolute;
-      z-index: -1;
-      left: 7%;
-      right: 7%;
-      bottom: 0;
-      height: 2px;
-    }
-    .storyhouse::after { background: var(--gold); box-shadow: 0 0 24px 5px rgba(255,184,65,.45); }
-    .lab::after { background: var(--cyan); box-shadow: 0 0 24px 5px rgba(25,216,255,.45); }
-    .venture-content { width: min(100%, 500px); }
-    .venture-logo {
-      display: block;
-      width: min(100%, 330px);
-      max-height: 155px;
-      object-fit: contain;
-      object-position: left center;
-      margin: 0 0 17px;
-      filter: drop-shadow(0 7px 22px rgba(0,0,0,.4));
-    }
-    .storyhouse .venture-logo { width: min(100%, 350px); }
-    .lab .venture-logo { width: min(100%, 360px); }
-    .eyebrow {
-      margin: 0 0 10px;
-      color: #e2e8f5;
-      font-size: 10px;
-      font-weight: 700;
-      letter-spacing: .22em;
-      text-transform: uppercase;
-    }
-    .venture-title { margin: 0; line-height: 1; }
-    .storyhouse .venture-title {
-      color: #ffd17d;
-      font-family: "Cormorant Garamond", Georgia, serif;
-      font-size: clamp(43px, 5vw, 66px);
-      font-weight: 700;
-    }
-    .lab .venture-title {
-      color: #55e4ff;
-      font-family: "Orbitron", sans-serif;
-      font-size: clamp(36px, 4.2vw, 54px);
-      font-weight: 800;
-      letter-spacing: .04em;
-    }
-    .subline { margin: 12px 0 24px; font-size: clamp(15px, 1.5vw, 18px); color: #f4f6ff; }
-    .storyhouse .subline { font-family: "Cormorant Garamond", Georgia, serif; font-size: 22px; font-weight: 600; }
-    .lab .subline { font-family: "Orbitron", sans-serif; font-size: 13px; letter-spacing: .02em; }
-    .explore {
-      display: inline-flex;
-      align-items: center;
-      justify-content: center;
-      gap: 15px;
-      min-height: 52px;
-      padding: 0 25px;
-      border: 1.5px solid currentColor;
-      border-radius: 999px;
-      background: rgba(3, 9, 25, .78);
-      font-size: 13px;
-      font-weight: 800;
-      transition: background .2s ease, transform .2s ease;
-      animation: heartbeat 2.8s ease-in-out infinite;
-      will-change: transform, box-shadow;
-    }
-    .storyhouse .explore { color: #ffd17d; --glow: rgba(255,185,67,.58); }
-    .lab .explore { color: #4be1ff; --glow: rgba(37,217,255,.58); animation-delay: .35s; }
-    .explore:hover, .explore:focus-visible {
-      background: rgba(5, 22, 48, .96);
-      transform: translateY(-2px) scale(1.035);
-      animation-play-state: paused;
-    }
-    .arrow { font-size: 21px; line-height: 1; }
-    @keyframes heartbeat {
-      0%, 55%, 100% { transform: scale(1); box-shadow: 0 0 12px 1px var(--glow); }
-      8% { transform: scale(1.035); box-shadow: 0 0 23px 4px var(--glow); }
-      16% { transform: scale(1); box-shadow: 0 0 12px 1px var(--glow); }
-      25% { transform: scale(1.025); box-shadow: 0 0 19px 3px var(--glow); }
-      34% { transform: scale(1); box-shadow: 0 0 12px 1px var(--glow); }
-    }
-    .footer {
-      min-height: 56px;
-      display: flex;
-      align-items: center;
-      justify-content: center;
-      padding: 17px;
-      color: #aebbd5;
-      background: #04091a;
-      font-size: 9px;
-      font-weight: 600;
-      letter-spacing: .28em;
-      text-align: center;
-      text-transform: uppercase;
-    }
-    @media (max-width: 760px) {
-      .header { flex-direction: column; align-items: flex-start; gap: 12px; padding: 13px 18px; }
-      .brand-image { width: 220px; max-height: 48px; }
-      .nav { width: 100%; justify-content: space-between; flex-wrap: wrap; gap: 10px; }
-      .nav a { font-size: 11px; }
-      .hero { min-height: 210px; }
-      .ventures { grid-template-columns: 1fr; }
-      .venture { min-height: 470px; padding: 28px 24px; }
-      .storyhouse { border-right: 0; border-bottom: 1px solid rgba(255,255,255,.16); }
-      .venture-logo { max-height: 125px; }
-    }
-    @media (prefers-reduced-motion: reduce) {
-      html { scroll-behavior: auto; }
-      .explore { animation: none; }
-      *, *::before, *::after { transition-duration: .01ms !important; }
-    }
-  </style>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#0b1230">
+<title>Dolvynex — Driven by Imagination</title>
+<meta name="description" content="Dolvynex is an independent venture studio. Explore Storyhouse and L.A.B.">
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,600&family=Nunito+Sans:opsz,wght@6..12,400;6..12,700&display=swap" rel="stylesheet">
+<style>
+:root{--night:#0b1230;--deep:#070c22;--cream:#fff1d6;--lamp:#ffc66b;--sea:#63e0ff;--mist:#c4cbe4}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;min-height:100vh;display:flex;flex-direction:column;color:var(--cream);font:16px/1.6 "Nunito Sans",Arial,sans-serif;
+  background:radial-gradient(60% 55% at 15% 75%,rgba(255,158,60,.2),transparent 70%),radial-gradient(55% 55% at 88% 70%,rgba(50,160,255,.18),transparent 70%),linear-gradient(var(--deep),var(--night) 60%,var(--deep))}
+a{color:inherit;text-decoration:none}
+a:focus-visible{outline:2px solid var(--cream);outline-offset:4px}
+header,main,footer{width:min(1080px,100% - 40px);margin-inline:auto}
+header{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:12px;padding:18px 0}
+.brand{font:600 24px "Fraunces",Georgia,serif;letter-spacing:.04em}
+.brand b{color:var(--sea)}
+nav{display:flex;flex-wrap:wrap;gap:24px;font-size:14px;font-weight:700;color:var(--mist)}
+nav a:hover{color:var(--lamp)}
+main{flex:1}
+.intro{text-align:center;padding:18px 0 30px}
+h1{margin:0;font:500 clamp(30px,4.2vw,48px)/1.15 "Fraunces",Georgia,serif;text-wrap:balance}
+.intro p{margin:12px auto 0;max-width:56ch;color:var(--mist)}
+.doors{display:grid;grid-template-columns:1fr 1fr;gap:28px}
+.door{--c:var(--lamp);display:flex;flex-direction:column;align-items:center;text-align:center;padding:14px 24px 28px;
+  border-radius:220px 220px 24px 24px;background:#0a1233;border:1px solid color-mix(in srgb,var(--c) 40%,transparent);
+  box-shadow:0 18px 60px -24px var(--c);transition:transform .25s,box-shadow .25s}
+.door:hover{transform:translateY(-4px);box-shadow:0 26px 70px -20px var(--c)}
+.lab{--c:var(--sea)}
+.door img{width:100%;max-width:420px;aspect-ratio:3/2;object-fit:cover;
+  -webkit-mask-image:radial-gradient(closest-side,#000 76%,transparent);mask-image:radial-gradient(closest-side,#000 76%,transparent)}
+.door p{margin:0 0 20px;max-width:36ch;color:var(--mist)}
+.door p{font-size:17px}
+.go{margin-top:auto;padding:12px 30px;border-radius:99px;background:var(--c);color:var(--deep);font-weight:700}
+footer{text-align:center;padding:24px 0;font-size:13px;color:var(--mist)}
+@media(max-width:720px){.doors{grid-template-columns:1fr}nav{gap:16px}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.door{transition:none}.door:hover{transform:none}}
+</style>
 </head>
 <body>
-  <header class="header">
-    <a href="/" aria-label="Dolvynex home">
-      <img class="brand-image" src="assets/logos/dolvynex-master.webp" alt="Dolvynex — Driven by Imagination">
-    </a>
-    <nav class="nav" aria-label="Main navigation">
-      <a href="/">Home</a>
-      <a href="/storyhouse/">Storyhouse</a>
-      <a href="/lab/">L.A.B.</a>
-      <a href="#about">About</a>
-      <a class="contact" href="mailto:hello@dolvynex.com">Contact</a>
-    </nav>
-  </header>
-
-  <main>
-    <section class="hero" id="about">
-      <div class="hero-content">
-        <img class="hero-mark" src="assets/logos/dolvynex-master.webp" alt="Dolvynex master logo">
-        <p class="hero-tagline">Driven by Imagination.</p>
-        <p class="descriptor">An Independent Venture Studio</p>
-        <div class="hero-rule"></div>
-      </div>
-    </section>
-
-    <section class="ventures" aria-label="Explore Dolvynex ventures">
-      <article class="venture storyhouse" style="background-image:url('assets/images/storyhouse-home.webp')">
-        <div class="venture-content">
-          <p class="eyebrow">Stories · Wonder · Imagination</p>
-          <img class="venture-logo" src="assets/logos/storyhouse-logo.webp" alt="Dolvynex Storyhouse — A Home for Magical Stories">
-          <h2 class="venture-title">Storyhouse</h2>
-          <p class="subline">A Home for Magical Stories.</p>
-          <a class="explore" href="/storyhouse/"><span>Explore Storyhouse</span><span class="arrow" aria-hidden="true">→</span></a>
-        </div>
-      </article>
-
-      <article class="venture lab" style="background-image:url('assets/images/lab-home.webp')">
-        <div class="venture-content">
-          <p class="eyebrow">Technology · Experiments · Possibilities</p>
-          <img class="venture-logo" src="assets/logos/lab-logo.webp" alt="Dolvynex L.A.B. — Learn. Apply. Build.">
-          <h2 class="venture-title">L.A.B.</h2>
-          <p class="subline">Learn. Apply. Build.</p>
-          <a class="explore" href="/lab/"><span>Explore L.A.B.</span><span class="arrow" aria-hidden="true">→</span></a>
-        </div>
-      </article>
-    </section>
-  </main>
-
-  <footer class="footer">An Independent Venture Studio</footer>
+<header>
+  <a class="brand" href="/">Dolvyne<b>x</b></a>
+  <nav aria-label="Main">
+    <a href="/storyhouse/">Storyhouse</a>
+    <a href="/lab/">L.A.B.</a>
+    <a href="mailto:hello@dolvynex.com">Contact</a>
+  </nav>
+</header>
+<main>
+  <section class="intro">
+    <h1>Stories to curl up with.<br>Ideas to build with.</h1>
+    <p>An independent venture studio.</p>
+  </section>
+  <section class="doors" aria-label="Our ventures">
+    <article class="door">
+      <img src="assets/logos/storyhouse-logo.webp" alt="Dolvynex Storyhouse logo">
+      <p>Books for little readers and the grown-ups beside them.</p>
+      <a class="go" href="/storyhouse/">Visit Storyhouse</a>
+    </article>
+    <article class="door lab">
+      <img src="assets/logos/lab-logo.webp" alt="Dolvynex L.A.B. logo">
+      <p>Technology experiments and new ideas.</p>
+      <a class="go" href="/lab/">Visit L.A.B.</a>
+    </article>
+  </section>
+</main>
+<footer>Driven by imagination.</footer>
 </body>
 </html>
