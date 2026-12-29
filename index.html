@@ -1,303 +1,39 @@
 <!doctype html>
 <html lang="en">
 <head>
-  <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-<<<<<<< HEAD
-  <meta name="theme-color" content="#0b1020">
-  <meta name="description" content="Dolvynex is an independent venture studio creating imaginative stories, creative products and useful technology.">
-  <title>Dolvynex — An Independent Venture Studio</title>
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
-  <style>
-    :root {
-      --bg: #090f1e;
-      --surface: #111a2d;
-      --surface-2: #162239;
-      --text: #f4f6fb;
-      --muted: #aab5c8;
-      --line: rgba(255,255,255,.11);
-      --mint: #83e0c0;
-      --blue: #8eb8ff;
-      --max: 1160px;
-    }
-    * { box-sizing: border-box; }
-    html { scroll-behavior: smooth; }
-    body {
-      margin: 0; background: var(--bg); color: var(--text);
-      font-family: "DM Sans", sans-serif; line-height: 1.6;
-    }
-    a { color: inherit; text-decoration: none; }
-    .shell { width: min(var(--max), calc(100% - 48px)); margin: 0 auto; }
-    .nav {
-      position: sticky; top: 0; z-index: 10; backdrop-filter: blur(18px);
-      background: rgba(9,15,30,.86); border-bottom: 1px solid var(--line);
-    }
-    .nav-inner { min-height: 78px; display:flex; align-items:center; justify-content:space-between; gap:24px; }
-    .brand { display:flex; align-items:center; gap:12px; font-family:Manrope,sans-serif; font-weight:800; letter-spacing:.13em; }
-    .brand-mark {
-      width:38px; height:38px; display:grid; place-items:center; border:1px solid rgba(131,224,192,.65);
-      border-radius:12px; color:var(--mint); font-size:14px; letter-spacing:-.08em;
-      background:linear-gradient(145deg,rgba(131,224,192,.15),rgba(142,184,255,.08));
-    }
-    .brand-name { font-size:15px; }
-    .nav-links { display:flex; align-items:center; gap:30px; color:var(--muted); font-size:14px; }
-    .nav-links a:hover, .footer-links a:hover { color:var(--text); }
-    .nav-cta { color:var(--text)!important; border:1px solid var(--line); padding:9px 15px; border-radius:999px; }
-    .hero { padding:104px 0 82px; position:relative; overflow:hidden; }
-    .hero:before {
-      content:""; position:absolute; width:620px; height:620px; right:-180px; top:-230px;
-      background:radial-gradient(circle,rgba(88,146,220,.18),transparent 68%); pointer-events:none;
-    }
-    .hero-content { max-width:850px; position:relative; }
-    .eyebrow { color:var(--mint); font-size:11px; font-weight:700; letter-spacing:.19em; text-transform:uppercase; margin:0 0 20px; }
-    h1,h2,h3,p { margin-top:0; }
-    h1,h2,h3 { font-family:Manrope,sans-serif; }
-    h1 { font-size:clamp(44px,7vw,78px); line-height:1.07; letter-spacing:-.055em; margin:0 0 24px; max-width:850px; }
-    h1 span { color:var(--mint); }
-    .hero-lead { color:#c0cada; font-size:clamp(17px,2vw,20px); max-width:660px; margin-bottom:32px; }
-    .hero-actions { display:flex; flex-wrap:wrap; gap:12px; }
-    .button { display:inline-flex; align-items:center; justify-content:center; gap:10px; padding:13px 19px; border-radius:999px; font-weight:700; font-size:14px; transition:transform .2s,background .2s; }
-    .button:hover { transform:translateY(-2px); }
-    .button-primary { background:var(--mint); color:#07151a; }
-    .button-secondary { border:1px solid var(--line); color:var(--text); }
-    .hero-note { color:#8491a7; font-size:13px; margin:28px 0 0; }
-    .ventures { padding:72px 0 92px; border-top:1px solid var(--line); }
-    .section-top { display:flex; justify-content:space-between; align-items:end; gap:28px; margin-bottom:30px; }
-    h2 { font-size:clamp(30px,4vw,44px); line-height:1.15; letter-spacing:-.04em; margin-bottom:12px; }
-    .section-intro { color:var(--muted); max-width:540px; margin:0; }
-    .venture-grid { display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:20px; }
-    .venture-card {
-      min-height:340px; display:flex; flex-direction:column; padding:30px; border:1px solid var(--line);
-      border-radius:22px; background:linear-gradient(145deg,rgba(255,255,255,.055),rgba(255,255,255,.018));
-      position:relative; overflow:hidden; transition:transform .22s,border-color .22s,background .22s;
-    }
-    .venture-card:hover { transform:translateY(-5px); border-color:rgba(255,255,255,.28); background:var(--surface); }
-    .venture-card:after { content:""; position:absolute; width:250px; height:250px; right:-100px; top:-110px; border-radius:50%; filter:blur(2px); pointer-events:none; }
-    .storyhouse:after { background:radial-gradient(circle,rgba(131,224,192,.19),transparent 70%); }
-    .lab:after { background:radial-gradient(circle,rgba(142,184,255,.2),transparent 70%); }
-    .card-icon { width:52px; height:52px; border:1px solid var(--line); border-radius:16px; display:grid; place-items:center; font-size:24px; margin-bottom:28px; background:rgba(255,255,255,.035); }
-    .storyhouse .card-icon { color:var(--mint); }
-    .lab .card-icon { color:var(--blue); }
-    .card-kicker { color:var(--muted); text-transform:uppercase; letter-spacing:.15em; font-size:10px; font-weight:700; margin-bottom:9px; }
-    .venture-card h3 { font-size:28px; letter-spacing:-.035em; margin-bottom:10px; }
-    .venture-card p { color:var(--muted); max-width:440px; margin-bottom:26px; }
-    .card-link { margin-top:auto; font-size:14px; font-weight:700; display:flex; align-items:center; gap:10px; }
-    .storyhouse .card-link { color:var(--mint); }
-    .lab .card-link { color:var(--blue); }
-    .card-link span { transition:transform .2s; }
-    .venture-card:hover .card-link span { transform:translateX(5px); }
-    .about { padding:68px 0 84px; border-top:1px solid var(--line); display:grid; grid-template-columns:.8fr 1.2fr; gap:60px; }
-    .about-copy { color:var(--muted); font-size:16px; max-width:650px; }
-    .principles { display:grid; grid-template-columns:repeat(2,1fr); gap:14px; }
-    .principle { padding:17px 18px; border:1px solid var(--line); border-radius:14px; color:#dce3ef; font-size:14px; }
-    .principle strong { display:block; color:var(--mint); font-size:11px; letter-spacing:.12em; margin-bottom:5px; }
-    footer { border-top:1px solid var(--line); padding:28px 0; color:var(--muted); font-size:13px; }
-    .footer-inner { display:flex; justify-content:space-between; align-items:center; gap:20px; flex-wrap:wrap; }
-    .footer-brand { color:var(--text); font-family:Manrope,sans-serif; font-weight:800; letter-spacing:.13em; }
-    .footer-links { display:flex; gap:22px; }
-    .copyright { width:100%; color:#77849a; font-size:12px; margin:4px 0 0; }
-    @media (max-width:700px) {
-      .shell { width:min(100% - 34px,var(--max)); }
-      .nav-inner { min-height:68px; }
-      .nav-links { gap:14px; font-size:12px; }
-      .nav-links a:not(.nav-cta) { display:none; }
-      .hero { padding:78px 0 65px; }
-      .section-top { display:block; }
-      .venture-grid { grid-template-columns:1fr; }
-      .venture-card { min-height:300px; padding:25px; }
-      .about { grid-template-columns:1fr; gap:24px; padding:58px 0; }
-    }
-    @media (max-width:420px) {
-      .brand-name { font-size:13px; }
-      .nav-cta { padding:8px 11px; }
-      .principles { grid-template-columns:1fr; }
-    }
-  </style>
-</head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#050b20">
+<title>Dolvynex | Driven by Imagination</title>
+<style>
+:root{--navy:#050b20;--cyan:#19d8ff;--gold:#ffc45b;--white:#f7f9ff}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--navy);color:var(--white);font-family:Inter,system-ui,-apple-system,"Segoe UI",sans-serif}a{color:inherit;text-decoration:none}
+header{min-height:82px;padding:14px clamp(18px,5vw,76px);display:flex;align-items:center;justify-content:space-between;gap:24px;background:#040a1dee;border-bottom:1px solid #28beff55}
+.brand{display:flex;align-items:center;gap:13px}.brand img{width:58px;height:48px;object-fit:contain}.brandname{font-size:clamp(20px,2.2vw,29px);font-weight:850;letter-spacing:.07em}.brandname span,h1 span{color:var(--cyan)}.tag{color:#69e6ff;font-size:12px;font-style:italic}
+nav{display:flex;align-items:center;gap:clamp(15px,3vw,42px)}nav a{font-size:14px}nav a:hover{color:var(--cyan)}.navcta{border:1px solid #19d8ff99;border-radius:30px;padding:10px 17px}
+.hero{min-height:340px;display:grid;place-items:center;text-align:center;padding:55px 20px;background:radial-gradient(ellipse at 50% 90%,#ffae4230,transparent 36%),radial-gradient(ellipse at 50% 30%,#0093ff33,transparent 43%),linear-gradient(#071632,#050b20);position:relative;overflow:hidden}
+.hero:before{content:"";position:absolute;inset:0;opacity:.22;background-image:radial-gradient(#8deaff 1px,transparent 1px);background-size:34px 34px;pointer-events:none}
+.hero-content{position:relative}.hero h1{font-size:clamp(38px,5vw,64px);letter-spacing:-.045em;margin:0}.hero .tagline{color:#7ceaff;font-size:clamp(18px,2vw,25px);font-style:italic;margin:10px 0}.descriptor{font-size:11px;letter-spacing:.28em;text-transform:uppercase;color:#dce6fa}.rule{width:110px;height:2px;margin:22px auto;background:linear-gradient(90deg,transparent,var(--cyan),var(--gold),transparent)}
+.ventures{display:grid;grid-template-columns:1fr 1fr;min-height:590px;background:#07122b}.venture{position:relative;isolation:isolate;min-height:590px;display:flex;align-items:flex-end;padding:clamp(28px,5vw,70px);background-size:cover;background-position:center;overflow:hidden}
+.venture:before{content:"";position:absolute;z-index:-1;inset:0;background:linear-gradient(0deg,#070a17f2 0%,#070a1799 43%,#070a1708 100%)}
+.storyhouse{border-right:1px solid #ffffff22}.storyhouse:after,.lab:after{content:"";position:absolute;z-index:-1;bottom:0;width:70%;height:1px}.storyhouse:after{background:var(--gold);box-shadow:0 0 28px 8px #ffb13a80}.lab:after{background:var(--cyan);box-shadow:0 0 28px 8px #19d8ff80}
+.content{max-width:520px}.kicker{font-size:11px;letter-spacing:.2em;text-transform:uppercase;color:#d4deef}.venture h2{font-size:clamp(42px,5vw,68px);line-height:1;margin:0}.storyhouse h2{font-family:Georgia,serif;color:#ffcf78}.lab h2{font-weight:850;color:#49dcff;letter-spacing:.02em}.subline{font-size:clamp(16px,1.8vw,20px);margin:14px 0 28px}
+.pulse{display:inline-flex;align-items:center;gap:16px;min-height:54px;padding:0 27px;border:1.5px solid currentColor;border-radius:999px;background:#040c1fbb;font-weight:750;animation:heartbeat 2.8s ease-in-out infinite;will-change:transform,box-shadow;transition:background .2s}
+.storyhouse .pulse{color:#ffd078;--glow:#ffb8418c}.lab .pulse{color:#48e1ff;--glow:#19d8ff8c;animation-delay:.35s}.pulse:hover,.pulse:focus-visible{transform:translateY(-2px) scale(1.035);background:#051430;animation-play-state:paused}
+@keyframes heartbeat{0%,55%,100%{transform:scale(1);box-shadow:0 0 13px 1px var(--glow)}8%{transform:scale(1.035);box-shadow:0 0 24px 4px var(--glow)}16%{transform:scale(1);box-shadow:0 0 12px 1px var(--glow)}25%{transform:scale(1.025);box-shadow:0 0 20px 3px var(--glow)}34%{transform:scale(1);box-shadow:0 0 12px 1px var(--glow)}}
+footer{text-align:center;padding:28px 18px 34px;color:#aebdd8;font-size:11px;letter-spacing:.28em;text-transform:uppercase}
+@media(max-width:760px){header{align-items:flex-start;flex-direction:column;gap:14px}nav{width:100%;justify-content:space-between;flex-wrap:wrap;gap:10px}nav a{font-size:12px}.ventures{grid-template-columns:1fr}.venture{min-height:500px}.storyhouse{border-right:0;border-bottom:1px solid #ffffff22}.hero{min-height:300px}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.pulse{animation:none}*{transition-duration:.01ms!important}}
+</style></head>
 <body>
-  <header class="nav">
-    <div class="shell nav-inner">
-      <a class="brand" href="/" aria-label="Dolvynex home">
-        <span class="brand-mark" aria-hidden="true">DX</span>
-        <span class="brand-name">DOLVYNEX</span>
-      </a>
-      <nav class="nav-links" aria-label="Main navigation">
-        <a href="#ventures">Ventures</a>
-        <a href="#about">About</a>
-        <a class="nav-cta" href="mailto:hello@dolvynex.com">Get in touch ↗</a>
-      </nav>
-    </div>
-  </header>
-
-  <main>
-    <section class="hero shell" id="home">
-      <div class="hero-content">
-        <p class="eyebrow">AN INDEPENDENT VENTURE STUDIO</p>
-        <h1>Ideas deserve<br>to become <span>something.</span></h1>
-        <p class="hero-lead">We imagine, create and build things that matter — from imaginative stories and creative experiences to useful digital products and technology.</p>
-        <div class="hero-actions">
-          <a class="button button-primary" href="#ventures">Explore our ventures <span>↓</span></a>
-          <a class="button button-secondary" href="mailto:hello@dolvynex.com">Start a conversation <span>↗</span></a>
-        </div>
-        <p class="hero-note">One studio. Different ideas. A shared ambition to make something meaningful.</p>
-      </div>
-    </section>
-
-    <section class="ventures" id="ventures">
-      <div class="shell">
-        <div class="section-top">
-          <div>
-            <p class="eyebrow">EXPLORE DOLVYNEX</p>
-            <h2>Two paths. One vision.</h2>
-          </div>
-          <p class="section-intro">Discover our creative and technology ventures. Each has its own space, products and experience — all part of Dolvynex.</p>
-        </div>
-
-        <div class="venture-grid">
-          <a class="venture-card storyhouse" href="/storyhouse" aria-label="Explore Dolvynex Storyhouse">
-            <div class="card-icon" aria-hidden="true">✦</div>
-            <p class="card-kicker">Creative ventures</p>
-            <h3>Dolvynex Storyhouse</h3>
-            <p>Stories, books and imaginative experiences that spark curiosity and bring little adventures to life.</p>
-            <div class="card-link">Explore Storyhouse <span>↗</span></div>
-          </a>
-
-          <a class="venture-card lab" href="/lab" aria-label="Explore Dolvynex Lab">
-            <div class="card-icon" aria-hidden="true">⌘</div>
-            <p class="card-kicker">Technology ventures</p>
-            <h3>Dolvynex Lab</h3>
-            <p>Software products, digital tools and thoughtful experiments designed to solve useful problems.</p>
-            <div class="card-link">Explore the Lab <span>↗</span></div>
-          </a>
-        </div>
-      </div>
-    </section>
-
-    <section class="about shell" id="about">
-      <div>
-        <p class="eyebrow">THE DOLVYNEX APPROACH</p>
-        <h2>Curiosity to creation.</h2>
-      </div>
-      <div>
-        <p class="about-copy">Dolvynex is an independent venture studio bringing different kinds of ideas to life. We believe good work begins with curiosity, grows through thoughtful experimentation and earns its place by being genuinely useful or meaningful.</p>
-        <div class="principles">
-          <div class="principle"><strong>01</strong>Stay curious.</div>
-          <div class="principle"><strong>02</strong>Build with intention.</div>
-          <div class="principle"><strong>03</strong>Keep the experience human.</div>
-          <div class="principle"><strong>04</strong>Learn, improve and keep creating.</div>
-        </div>
-      </div>
-=======
-  <meta name="theme-color" content="#020D27">
-  <meta name="description" content="DOLVYNEX — Smarter Moves. Better Decisions. Intelligent market research, analysis and decision support.">
-  <title>DOLVYNEX — Smarter Moves. Better Decisions.</title>
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="styles.css">
-</head>
-<body>
-  <header class="nav">
-    <a class="brand" href="#home" aria-label="DOLVYNEX home">
-      <span class="brand-mark">D<span>X</span></span>
-      <span class="brand-name">DOLVYNEX</span>
-    </a>
-    <nav aria-label="Main navigation">
-      <a href="#platform">Platform</a>
-      <a href="#principles">Our approach</a>
-      <a href="#about">About</a>
-      <a class="nav-cta" href="mailto:hello@dolvynex.com">Get in touch</a>
-    </nav>
-  </header>
-
-  <main id="home">
-    <section class="hero">
-      <div class="hero-copy">
-        <p class="eyebrow"><span></span> INTELLIGENCE • CLARITY • ACTION</p>
-        <h1>Smarter Moves.<br><em>Better Decisions.</em></h1>
-        <p class="lead">Turning complex market information into clearer, more informed decisions.</p>
-        <div class="hero-actions">
-          <a class="button primary" href="#platform">Explore our vision</a>
-          <a class="button secondary" href="mailto:hello@dolvynex.com">Contact us <span>↗</span></a>
-        </div>
-        <p class="note">Building thoughtful technology for market research, analysis and decision support.</p>
-      </div>
-     <div class="hero-art">
-  <img src="dolvynex-master-logo.png" alt="DOLVYNEX brand emblem">
-</div>
-    </section>
-
-    <section class="statement" id="about">
-      <p class="eyebrow">THE DOLVYNEX IDEA</p>
-      <h2>More than information.<br><span>Intelligence you can act on.</span></h2>
-      <p>Markets generate an enormous amount of data, news and noise. DOLVYNEX is being built to help bring the relevant pieces together, examine them carefully and present useful context when it matters.</p>
-    </section>
-
-    <section class="platform" id="platform">
-      <div class="section-heading">
-        <p class="eyebrow">OUR FIRST FLAGSHIP PRODUCT</p>
-        <h2>Market intelligence,<br><span>designed around decisions.</span></h2>
-        <p>Our first platform is focused on research-led market awareness and disciplined decision support.</p>
-      </div>
-      <div class="feature-grid">
-        <article class="feature">
-          <div class="feature-icon">01</div>
-          <h3>Market awareness</h3>
-          <p>Bring market context, events and relevant information into one considered view.</p>
-        </article>
-        <article class="feature">
-          <div class="feature-icon">02</div>
-          <h3>Research & analysis</h3>
-          <p>Explore patterns, test ideas and understand the evidence behind an insight.</p>
-        </article>
-        <article class="feature">
-          <div class="feature-icon">03</div>
-          <h3>Risk-conscious decisions</h3>
-          <p>Keep uncertainty, data quality and risk visible alongside every opportunity.</p>
-        </article>
-      </div>
-      <p class="disclaimer">DOLVYNEX is developing research and decision-support technology. Nothing on this page is investment advice or a promise of returns.</p>
-    </section>
-
-    <section class="principles" id="principles">
-      <p class="eyebrow">WHAT GUIDES US</p>
-      <div class="principle-list">
-        <div><strong>01</strong><span>Evidence before opinion.</span></div>
-        <div><strong>02</strong><span>Clarity over noise.</span></div>
-        <div><strong>03</strong><span>Risk before reward.</span></div>
-        <div><strong>04</strong><span>Progress through continuous learning.</span></div>
-      </div>
-    </section>
-
-    <section class="closing">
-      <p class="eyebrow">DOLVYNEX</p>
-      <h2>See the signal.<br><span>Make your move.</span></h2>
-      <a class="button primary" href="mailto:hello@dolvynex.com">Start a conversation <span>↗</span></a>
->>>>>>> origin/main
-    </section>
-  </main>
-
-  <footer>
-<<<<<<< HEAD
-    <div class="shell footer-inner">
-      <a class="footer-brand" href="/">DOLVYNEX</a>
-      <div class="footer-links">
-        <a href="/storyhouse">Storyhouse</a>
-        <a href="/lab">Lab</a>
-        <a href="mailto:hello@dolvynex.com">Contact</a>
-      </div>
-      <p class="copyright">© <span id="year"></span> Dolvynex. All rights reserved.</p>
-    </div>
-  </footer>
-  <script>document.getElementById("year").textContent = new Date().getFullYear();</script>
-=======
-    <a class="footer-brand" href="#home">DOLVYNEX</a>
-    <p>Smarter Moves. Better Decisions.</p>
-    <small>© <span id="year"></span> DOLVYNEX. All rights reserved.</small>
-  </footer>
-  <script>document.getElementById('year').textContent = new Date().getFullYear();</script>
->>>>>>> origin/main
-</body>
-</html>
+<header>
+<a class="brand" href="/" aria-label="Dolvynex home"><img src="assets/logos/dolvynex-mark.png" alt="Dolvynex dolphin mark"><div><div class="brandname">DOLVYNE<span>X</span></div><div class="tag">Driven by Imagination.</div></div></a>
+<nav aria-label="Main navigation"><a href="/">Home</a><a href="/storyhouse/">Storyhouse</a><a href="/lab/">L.A.B.</a><a href="#about">About</a><a class="navcta" href="mailto:hello@dolvynex.com">Contact</a></nav>
+</header>
+<main>
+<section class="hero" id="about"><div class="hero-content"><h1>DOLVYNE<span>X</span></h1><p class="tagline">Driven by Imagination.</p><p class="descriptor">An Independent Venture Studio</p><div class="rule"></div></div></section>
+<section class="ventures" aria-label="Explore Dolvynex ventures">
+<article class="venture storyhouse" style="background-image:url('assets/images/storyhouse-home.jpg')"><div class="content"><p class="kicker">Stories · Wonder · Imagination</p><h2>Storyhouse</h2><p class="subline">A Home for Magical Stories.</p><a class="pulse" href="/storyhouse/"><span>Explore Storyhouse</span><span aria-hidden="true">→</span></a></div></article>
+<article class="venture lab" style="background-image:url('assets/images/lab-home.jpg')"><div class="content"><p class="kicker">Technology · Experiments · Possibilities</p><h2>L.A.B.</h2><p class="subline">Learn. Apply. Build.</p><a class="pulse" href="/lab/"><span>Explore L.A.B.</span><span aria-hidden="true">→</span></a></div></article>
+</section></main>
+<footer>An Independent Venture Studio</footer>
+</body></html>
