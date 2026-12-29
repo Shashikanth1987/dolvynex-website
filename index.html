@@ -23,10 +23,10 @@ footer{text-align:center;padding:14px 20px 24px;color:#aebbd5;font-size:10px;let
 @media(max-width:760px){header{width:calc(100% - 36px);padding:12px 0 16px;flex-direction:column;align-items:flex-start;gap:12px}.brand-symbol{width:66px;height:66px}nav{width:100%;justify-content:space-between;gap:12px;font-size:12px}main{width:calc(100% - 36px)}.intro{padding:24px 0 20px}.ventures{grid-template-columns:1fr;gap:18px}.card{min-height:420px;padding:18px 20px 26px}.card-art{height:280px}.card-title{font-size:34px}.lab .card-title{font-size:29px}}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.card,.visit{transition:none;animation:none}.card:hover{transform:none}}
 
-    .card-link{position:absolute;inset:0;z-index:1;border-radius:inherit}
-    .card-art a,.card-bottom a{position:relative;z-index:2}
-    .card-art img{cursor:pointer}
-    </style>
+.card-art a{display:grid;place-items:center;width:100%;height:100%;position:relative;z-index:2;cursor:pointer}
+.card-art a:focus-visible{outline:2px solid var(--cyan);outline-offset:5px;border-radius:12px}
+
+</style>
 </head>
 <body>
 <header>
@@ -40,12 +40,11 @@ footer{text-align:center;padding:14px 20px 24px;color:#aebbd5;font-size:10px;let
   <section class="intro" aria-label="Dolvynex identity"><p class="descriptor">Dolvynex Studio</p><div class="rule"></div></section>
   <section class="ventures" aria-label="Explore Dolvynex ventures">
     <article class="card story">
-      <a class="card-link" href="/storyhouse/" aria-label="Visit Dolvynex Storyhouse"></a>
-      <div class="card-art"><a href="/storyhouse/"><img src="assets/logos/storyhouse-logo.webp" alt="Dolvynex Storyhouse logo"></a></div>
+      <div class="card-art"><a href="/storyhouse/" aria-label="Visit Dolvynex Storyhouse"><img src="assets/logos/storyhouse-logo.webp" alt="Dolvynex Storyhouse logo"></a></div>
       <div class="card-bottom"><h1 class="card-title">Storyhouse</h1><a class="visit" href="/storyhouse/"><span>Explore Storyhouse</span><span class="arrow" aria-hidden="true">→</span></a></div>
     </article>
     <article class="card lab">
-      <div class="card-art"><img src="assets/logos/lab-logo.webp" alt="Dolvynex L.A.B. logo"></div>
+      <div class="card-art"><a href="/lab/" aria-label="Visit Dolvynex L.A.B."><img src="assets/logos/lab-logo.webp" alt="Dolvynex L.A.B. logo"></a></div>
       <div class="card-bottom"><h2 class="card-title">L.A.B.</h2><a class="visit" href="/lab/"><span>Explore L.A.B.</span><span class="arrow" aria-hidden="true">→</span></a></div>
     </article>
   </section>

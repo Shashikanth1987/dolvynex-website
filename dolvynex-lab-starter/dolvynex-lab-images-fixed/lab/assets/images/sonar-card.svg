@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 260">
+    <defs><linearGradient id="g" x2="1" y2="1"><stop stop-color="#0c1c3b"/><stop offset="1" stop-color="#211044"/></linearGradient><radialGradient id="r"><stop stop-color="#20dcff" stop-opacity=".35"/><stop offset="1" stop-color="#20dcff" stop-opacity="0"/></radialGradient></defs>
+    <rect width="360" height="260" rx="18" fill="url(#g)"/><circle cx="180" cy="115" r="150" fill="url(#r)"/>
+    <g><circle cx="180" cy="120" r="78" fill="none" stroke="#26ddff" stroke-width="5"/><circle cx="180" cy="120" r="48" fill="none" stroke="#26ddff" stroke-width="4" opacity=".8"/><circle cx="180" cy="120" r="18" fill="#26ddff"/><path d="M180 120L238 75" stroke="#ffbf55" stroke-width="7" stroke-linecap="round"/></g><path d="M28 210H332" stroke="#20dcff" stroke-opacity=".55" stroke-width="2"/>
+    <text x="28" y="238" fill="#fff" font-family="Arial,sans-serif" font-size="18" font-weight="700">Dolvynex Sonar</text>
+    </svg>
