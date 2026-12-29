@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#071020">
+<title>Dolvynex Storyhouse — A Home for Magical Stories</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600;700&family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#071020;--panel:#101c31;--gold:#f5c36b;--cream:#fff2d7;--muted:#c7cfdb}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--bg);color:#fff;font-family:Inter,Arial,sans-serif}a{color:inherit;text-decoration:none}
+header{height:78px;display:flex;align-items:center;justify-content:space-between;padding:10px clamp(18px,4vw,64px);background:#050b18;border-bottom:1px solid #d7a95755;position:sticky;top:0;z-index:10}
+.brand{display:flex;align-items:center;gap:12px}.brand img{width:64px;height:58px;object-fit:contain}.brand-title{font:700 25px "Cormorant Garamond",Georgia,serif;color:var(--cream);line-height:1}.brand-sub{font:italic 15px "Cormorant Garamond",Georgia,serif;color:var(--gold)}
+nav{display:flex;align-items:center;gap:clamp(14px,2.5vw,32px);font-size:13px;font-weight:600}nav a:hover{color:var(--gold)}.nav-icons{display:flex;gap:16px;font-size:19px;color:#f7e5c2}
+.hero{height:min(490px,52vw);min-height:360px;position:relative;display:flex;align-items:center;padding:clamp(25px,6vw,90px);background:linear-gradient(90deg,#071020 0%,#071020dd 35%,#07102022 72%),url('assets/images/books/sid-mysterious-egg-hero.jpg') center/cover no-repeat}
+.hero:after{content:"";position:absolute;inset:auto 0 0;height:100px;background:linear-gradient(transparent,var(--bg))}
+.hero-copy{position:relative;z-index:1;max-width:440px}.eyebrow{color:var(--gold);font-size:11px;font-weight:700;letter-spacing:.22em;text-transform:uppercase}.hero h1{font:700 clamp(42px,5.2vw,68px)/.95 "Cormorant Garamond",Georgia,serif;color:#ffda8e;margin:14px 0;text-shadow:0 3px 20px #000}.hero p{font-size:15px;line-height:1.6;color:#f4eee3;max-width:370px}.actions{display:flex;gap:12px;flex-wrap:wrap;margin-top:22px}.btn{display:inline-flex;align-items:center;justify-content:center;padding:13px 22px;border-radius:30px;background:var(--gold);color:#1b1720;font-size:13px;font-weight:800;border:1px solid var(--gold)}.btn.secondary{background:#071020b8;color:#fff;border-color:#f5c36b}.btn:hover{filter:brightness(1.1);transform:translateY(-1px)}
+main{padding-bottom:40px}.shelf{padding:18px clamp(18px,4vw,64px) 8px}.shelf-head{display:flex;align-items:center;justify-content:space-between;margin-bottom:13px}.shelf h2{font:700 27px "Cormorant Garamond",Georgia,serif;color:var(--cream);margin:0}.shelf-head a{font-size:12px;color:var(--gold)}.rail{display:grid;grid-auto-flow:column;grid-auto-columns:minmax(135px,17%);gap:15px;overflow-x:auto;overscroll-behavior-inline:contain;scrollbar-width:thin;scrollbar-color:#80633d #17243a;padding:3px 2px 17px}.book{min-width:0;cursor:pointer;transition:transform .2s ease}.book:hover{transform:scale(1.045)}.book img{display:block;width:100%;aspect-ratio:3/4;object-fit:cover;border-radius:9px;border:1px solid #ffffff24;box-shadow:0 7px 22px #0008}.book-title{font-size:12px;font-weight:700;margin:8px 2px 3px}.book-meta{font-size:10px;color:#aeb9ca;margin:0 2px}
+.personal{margin:35px clamp(18px,4vw,64px);padding:clamp(22px,4vw,42px);border:1px solid #d9ad5d77;border-radius:18px;background:radial-gradient(ellipse at 85% 20%,#b47a3230,transparent 38%),linear-gradient(120deg,#1b2131,#111a2a);display:flex;align-items:center;justify-content:space-between;gap:24px}.personal h2{font:700 clamp(27px,3vw,39px) "Cormorant Garamond",Georgia,serif;color:#ffdc9a;margin:0 0 8px}.personal p{color:#d7dce5;line-height:1.6;margin:0;max-width:620px;font-size:14px}
+footer{border-top:1px solid #ffffff18;padding:25px clamp(18px,4vw,64px);display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap;color:#aab6c9;font-size:11px}footer a{color:var(--gold)}
+.modal{position:fixed;inset:0;background:#000b;display:none;align-items:center;justify-content:center;padding:20px;z-index:20}.modal.open{display:flex}.modal-card{max-width:420px;width:100%;background:#111d32;border:1px solid #d6ad62;border-radius:16px;padding:25px}.modal-card h3{font:700 30px "Cormorant Garamond",serif;color:var(--gold);margin:0 0 8px}.modal-card p{color:#d2d9e4;line-height:1.6}.close{float:right;background:none;border:0;color:white;font-size:24px;cursor:pointer}
+@media(max-width:700px){header{height:auto;align-items:flex-start;flex-direction:column;gap:12px}nav{width:100%;justify-content:space-between;gap:9px;font-size:11px}.nav-icons{display:none}.hero{height:430px;min-height:430px;background-position:60% center}.hero:before{content:"";position:absolute;inset:0;background:#07102055}.rail{grid-auto-columns:36%}.personal{align-items:flex-start;flex-direction:column}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{transition:none!important}}
+@media(min-width:701px){.rail{grid-auto-columns:175px}.hero{max-width:1100px;margin:0 auto;height:420px}}
+</style></head>
+<body>
+<header>
+<a class="brand" href="/" aria-label="Back to Dolvynex"><img src="../assets/logos/storyhouse-logo.webp" alt="Dolvynex Storyhouse logo"><span><span class="brand-title">Dolvynex</span><br><span class="brand-sub">Storyhouse</span></span></a>
+<nav aria-label="Storyhouse navigation"><a href="/storyhouse/">Home</a><a href="#explore">Explore</a><a href="#personalised">Personalised Books</a><a href="#about">About</a><span class="nav-icons">⌕　♡　♙</span></nav>
+</header>
+<section class="hero">
+<div class="hero-copy"><div class="eyebrow">Featured adventure · Ages 3–6</div><h1>Sid and the<br>Mysterious Egg</h1><p>A curious discovery. A tiny dinosaur. An adventure waiting to hatch.</p><div class="actions"><a class="btn" href="#trending">Explore Book　→</a><button class="btn secondary" onclick="openBook('Sid and the Mysterious Egg')">View Details</button></div></div>
+</section>
+<main id="explore">
+<section class="shelf" id="trending"><div class="shelf-head"><h2>🔥 Trending Now</h2><a href="#trending">View all →</a></div><div class="rail">
+<article class="book" onclick="openBook('Sid and the Mysterious Egg')"><img src="assets/images/books/trending-1.jpg" alt="Sid and the Mysterious Egg cover"><div class="book-title">Sid and the Mysterious Egg</div><p class="book-meta">Adventure · Ages 3–6</p></article>
+<article class="book" onclick="openBook('The Lost Dino Valley')"><img src="assets/images/books/trending-2.jpg" alt="The Lost Dino Valley sample cover"><div class="book-title">The Lost Dino Valley</div><p class="book-meta">Dinosaurs · Ages 4–7</p></article>
+<article class="book" onclick="openBook('The Magic Treehouse')"><img src="assets/images/books/trending-3.jpg" alt="The Magic Treehouse sample cover"><div class="book-title">The Magic Treehouse</div><p class="book-meta">Fantasy · Ages 3–6</p></article>
+<article class="book" onclick="openBook('Space Explorer Sid')"><img src="assets/images/books/trending-4.jpg" alt="Space Explorer Sid sample cover"><div class="book-title">Space Explorer Sid</div><p class="book-meta">Space · Ages 4–8</p></article>
+<article class="book" onclick="openBook('The Ocean Secret')"><img src="assets/images/books/trending-5.jpg" alt="The Ocean Secret sample cover"><div class="book-title">The Ocean Secret</div><p class="book-meta">Underwater · Ages 3–7</p></article>
+</div></section>
+<section class="shelf"><div class="shelf-head"><h2>🧭 Adventure &amp; Exploration</h2><a href="#explore">View all →</a></div><div class="rail">
+<article class="book" onclick="openBook('Jungle Rescue')"><img src="assets/images/books/adventure-1.jpg" alt="Jungle Rescue sample cover"><div class="book-title">Jungle Rescue</div><p class="book-meta">Adventure · Ages 4–7</p></article>
+<article class="book" onclick="openBook('Mountain Quest')"><img src="assets/images/books/adventure-2.jpg" alt="Mountain Quest sample cover"><div class="book-title">Mountain Quest</div><p class="book-meta">Adventure · Ages 5–8</p></article>
+<article class="book" onclick="openBook('The Hidden Cave')"><img src="assets/images/books/adventure-3.jpg" alt="The Hidden Cave sample cover"><div class="book-title">The Hidden Cave</div><p class="book-meta">Mystery · Ages 4–8</p></article>
+<article class="book" onclick="openBook('Pirate Island')"><img src="assets/images/books/adventure-4.jpg" alt="Pirate Island sample cover"><div class="book-title">Pirate Island</div><p class="book-meta">Adventure · Ages 4–7</p></article>
+<article class="book" onclick="openBook('Desert Discovery')"><img src="assets/images/books/adventure-5.jpg" alt="Desert Discovery sample cover"><div class="book-title">Desert Discovery</div><p class="book-meta">Exploration · Ages 5–8</p></article>
+</div></section>
+<section class="shelf"><div class="shelf-head"><h2>🌙 Bedtime Stories</h2><a href="#explore">View all →</a></div><div class="rail">
+<article class="book" onclick="openBook('Good Night, Little Explorer')"><img src="assets/images/books/bedtime-1.jpg" alt="Good Night Little Explorer sample cover"><div class="book-title">Good Night, Little Explorer</div><p class="book-meta">Bedtime · Ages 2–5</p></article>
+<article class="book" onclick="openBook('The Sleepy Moon')"><img src="assets/images/books/bedtime-2.jpg" alt="The Sleepy Moon sample cover"><div class="book-title">The Sleepy Moon</div><p class="book-meta">Bedtime · Ages 2–5</p></article>
+<article class="book" onclick="openBook('Rainy Day Friends')"><img src="assets/images/books/bedtime-3.jpg" alt="Rainy Day Friends sample cover"><div class="book-title">Rainy Day Friends</div><p class="book-meta">Friendship · Ages 3–6</p></article>
+<article class="book" onclick="openBook('The Starry Boat')"><img src="assets/images/books/bedtime-4.jpg" alt="The Starry Boat sample cover"><div class="book-title">The Starry Boat</div><p class="book-meta">Bedtime · Ages 3–6</p></article>
+<article class="book" onclick="openBook('Dream Garden')"><img src="assets/images/books/bedtime-5.jpg" alt="Dream Garden sample cover"><div class="book-title">Dream Garden</div><p class="book-meta">Fantasy · Ages 3–6</p></article>
+</div></section>
+<section class="personal" id="personalised"><div><h2>Make your child the hero.</h2><p>Discover personalised stories made around your little reader. Their name, their adventure, their very own place in the story.</p></div><a class="btn" href="mailto:hello@dolvynex.com?subject=Personalised%20Storyhouse%20Books">Discover Personalised Books　→</a></section>
+</main>
+<footer id="about"><span>© Dolvynex Storyhouse</span><span>A Home for Magical Stories.</span><a href="/">Part of Dolvynex · Back to main site</a></footer>
+<div class="modal" id="bookModal" role="dialog" aria-modal="true" aria-labelledby="modalTitle" onclick="if(event.target===this)closeBook()"><div class="modal-card"><button class="close" onclick="closeBook()" aria-label="Close">×</button><h3 id="modalTitle">Book title</h3><p>This is a sample Storyhouse book listing. Book descriptions, previews, pricing and purchase options will be added when the catalogue is ready.</p><p><strong>Coming soon to Dolvynex Storyhouse.</strong></p><button class="btn" onclick="closeBook()">Back to browsing</button></div></div>
+<script>
+function openBook(title){document.getElementById('modalTitle').textContent=title;document.getElementById('bookModal').classList.add('open')}
+function closeBook(){document.getElementById('bookModal').classList.remove('open')}
+document.addEventListener('keydown',e=>{if(e.key==='Escape')closeBook()});
+</script>
+</body></html>
