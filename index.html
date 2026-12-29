@@ -39,6 +39,17 @@ h1{margin:0;font:500 clamp(30px,4.2vw,48px)/1.15 "Fraunces",Georgia,serif;text-w
 footer{text-align:center;padding:24px 0;font-size:13px;color:var(--mist)}
 @media(max-width:720px){.doors{grid-template-columns:1fr}nav{gap:16px}}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.door{transition:none}.door:hover{transform:none}}
+
+.hero{margin-bottom:24px}
+.hero h1{margin:0}
+.hero img{display:block;width:100%;height:auto;max-height:460px;object-fit:cover;
+  -webkit-mask-image:linear-gradient(transparent,#000 8%,#000 90%,transparent);mask-image:linear-gradient(transparent,#000 8%,#000 90%,transparent)}
+.go{position:relative;animation:blink 2s ease-in-out infinite}
+.go::before,.go::after{content:"";position:absolute;inset:0;border-radius:inherit;border:2px solid var(--c);pointer-events:none;animation:ripple 2s ease-out infinite}
+.go::after{animation-delay:1s}
+@keyframes blink{50%{box-shadow:0 0 26px 6px var(--c);filter:brightness(1.18)}}
+@keyframes ripple{from{transform:scale(1);opacity:.9}to{transform:scale(1.35,1.9);opacity:0}}
+@media(prefers-reduced-motion:reduce){.go,.go::before,.go::after{animation:none}.go::before,.go::after{display:none}}
 </style>
 </head>
 <body>
@@ -50,11 +61,11 @@ footer{text-align:center;padding:24px 0;font-size:13px;color:var(--mist)}
     <a href="mailto:hello@dolvynex.com">Contact</a>
   </nav>
 </header>
-<main>
-  <section class="intro">
-    <h1>Stories to curl up with.<br>Ideas to build with.</h1>
-    <p>An independent venture studio.</p>
+  <section class="hero">
+    <h1><picture><source media="(max-width:720px)" srcset="assets/logos/dolvynex-master.webp"><img src="assets/logos/dolvynex-wide.webp" alt="Dolvynex. Driven by Imagination. An independent venture studio."></picture></h1>
   </section>
+<main>
+
   <section class="doors" aria-label="Our ventures">
     <article class="door">
       <img src="assets/logos/storyhouse-logo.webp" alt="Dolvynex Storyhouse logo">
@@ -68,6 +79,6 @@ footer{text-align:center;padding:24px 0;font-size:13px;color:var(--mist)}
     </article>
   </section>
 </main>
-<footer>Driven by imagination.</footer>
+<footer>© Dolvynex</footer>
 </body>
 </html>
